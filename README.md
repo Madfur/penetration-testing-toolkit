@@ -1,6 +1,5 @@
  
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)  
-**Author:** [Shashi Samana](https://github.com/satyaupendrasamana)
+
 
 
 
