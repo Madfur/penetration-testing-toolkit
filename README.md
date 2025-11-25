@@ -47,15 +47,6 @@ Penetration-Testing-Toolkit/
 
 ---
 
-Author
-
-Satya Upendra Samana
-B.Tech – Mechanical Engineering
-Aditya College of Engineering and Technology
-
-Credits
-
-This project was developed as part of the CODTECH IT SOLUTIONS PVT. LTD. Cybersecurity & Ethical Hacking Internship, with assistance from ChatGPT (OpenAI).
 
 
 
